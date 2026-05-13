@@ -45,8 +45,8 @@ Macros are only matched when **not** immediately followed by a letter, so names 
 
 - **Nesting** — macro arguments are processed recursively, so delimiters nested inside other delimiters are each expanded correctly.
 - **Brace matching** — the argument boundary is found by counting `{` and `}` characters, correctly skipping LaTeX control sequences (e.g. `\{`, `\frac`, `\\`) so they do not affect the depth count.
-- **Comment passthrough** — content after a `%` on any line is treated as a LaTeX comment and passed through verbatim; macros inside comments are not expanded.
-- **Substring safety** — macros are only matched when they appear as a complete token (not as a prefix of a longer control word).
+- **Comment passthrough** — content after a `%` on any line is ignored.
+- **Substring safety** — macros are only matched when they appear as a complete token.
 
 ---
 
